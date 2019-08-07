@@ -5,7 +5,7 @@ It allows the flexibility to combine various components in various orders. In th
 
 There are 6 PipeLineElements:
 * [Sources](wiki/Sources): allow to define how the data should enter the platform. This ranges from setting up HTTP server accepting PUT requests, setting up websockets, or reading data from file. 
-* Sinks: allow to define how the platform should report its conclusions. HTTP Post, simple printing and websocket sinks are available.
+* [Sinks](wiki/Sinks): allow to define how the platform should report its conclusions. HTTP Post, simple printing and websocket sinks are available.
 * Windowing: allow to define a windowing functions. 
 * Filtering: allows to filter the incoming data through one or more SPARQL queries.
 * Abstraction: allows to perform DL reasoning on the incoming data. One can define DL queries in [manchester syntax](https://www.w3.org/TR/owl2-manchester-syntax/). 
