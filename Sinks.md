@@ -25,6 +25,7 @@ SinkInf postSink = new HTTPPostSink(url);
 PipeLineComponent sinkComp = new PipeLineComponent(postSink,null);
 ```
 ## WebSocketClientSink
-
+Opens a websocket client such that it can send data to a websocket server
 
 ## WebSocketServerSink
+Opens a websocket server, such that it can send data to one or more websocket clients
