@@ -4,7 +4,7 @@ Streaming MASSIF uses the concept of PipeLines to combine various processing com
 It allows the flexibility to combine various components in various orders. In the original paper, the order was fixed to filtering, abstraction and then CEP, however, this order has now been relaxed.
 
 There are 6 PipeLineElements:
-* Sources: allow to define how the data should enter the platform. This ranges from setting up HTTP server accepting PUT requests, setting up websockets, or reading data from file. 
+* [Sources](../Sources): allow to define how the data should enter the platform. This ranges from setting up HTTP server accepting PUT requests, setting up websockets, or reading data from file. 
 * Sinks: allow to define how the platform should report its conclusions. HTTP Post, simple printing and websocket sinks are available.
 * Windowing: allow to define a windowing functions. 
 * Filtering: allows to filter the incoming data through one or more SPARQL queries.
