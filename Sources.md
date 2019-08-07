@@ -16,3 +16,58 @@ FileSource fsource = new FileSource(fileName,timeOut);
 PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
 fsource.stream();
 ```
+## HTTPGetSource
+
+Allows to continuously pull an HTTP source through an HTTP get request.
+Parameters:
+* url: the URL that should be pulled
+* pullTimeOut: the amount of time between pulls.
+
+HTTPGetSource example:
+```
+String url=...
+long pullTimeOut=...
+HTTPGetSource fsource = new HTTPGetSource(url,pullTimeOut);
+PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
+fsource.stream();
+```
+
+## HTTPPostSource
+Provides a Source that can be externally called through the provided url through an HTTP Post request.
+Parameters:
+* path: the path on which the POST request can be called..
+
+HTTPPostSource example:
+```
+String path=...
+HTTPPostSource fsource = new HTTPGetSource(path);
+PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
+fsource.stream();
+```
+
+## WebSocketClientSource
+Allows to connect to a websocket server on a certain url.
+Parameters:
+* wsURL: the websocket URL to connect to.
+
+WebSocketClientSource example:
+```
+String wsURL=...
+WebSocketClientSource fsource = new WebSocketClientSource(wsURL);
+PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
+fsource.stream();
+```
+## WebSocketServerSource
+Allows to set up a websocket server, so that websocket clients can transmit data.
+Parameters:
+* wsURL: the websocket URL to connect to.
+* port
+
+WebSocketServerSource example:
+```
+String wsURL=...
+int port=...
+WebSocketServerSource fsource = new WebSocketServerSource(port,wsURL);
+PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
+fsource.stream();
+```
