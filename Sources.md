@@ -61,7 +61,7 @@ fsource.stream();
 Allows to set up a websocket server, so that websocket clients can transmit data.
 Parameters:
 * wsURL: the websocket URL to connect to.
-* port
+* port: the port that should be used to host the websocket
 
 WebSocketServerSource example:
 ```
