@@ -71,3 +71,8 @@ WebSocketServerSource fsource = new WebSocketServerSource(port,wsURL);
 PipeLineComponent sourceComp = new PipeLineComponent(fsource,Collections.singletonList(windowComp));
 fsource.stream();
 ```
+
+## Creating your own Source:
+
+Of course, you can implement your own source. Just implement the idlab.massif.interfaces.core.SourceInf interface.
+Just make sure to call the idlab.massif.interfaces.core.ListenerInf.notify(int queryID, String event) method with the data represented in a serialized ontology format as a String. The queryID can be 0 if none is present.
